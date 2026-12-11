@@ -90,6 +90,7 @@ jobs:
 | `license-check-allowed-additional`   | false      | string  |           | Provide a semicolon separated list of SPDX-license identifiers that you want to additionally allow. |
 | `lint`                               | false      | boolean | `false`   | Set to `true` to run the `lint` script in a repository's `package.json`.           |
 | `node-versions`                      | false      | string  | `'["24", "26"]'`   | Provide A JSON array that specifies the Node.js versions on which the job should run.           |
+| `timeout-minutes`                    | false      | number  | `10`      | The maximum number of minutes a job can run before it is cancelled. Only supported by `plugins-ci.yml`. |
 
 ## Release workflow
 
